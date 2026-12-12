@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Welcome to RYZEN SMP — build, explore, compete, and make your mark.">
+  <title>RYZEN SMP — Your adventure starts here</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="RYZEN SMP home"><span class="brand-mark">R</span><span>RYZEN<span class="brand-muted"> SMP</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#rules">Rules</a><a href="#staff">Staff</a><a href="#store">Store</a>
+      <a class="nav-discord" href="https://discord.gg/vygXZzNTt" target="_blank" rel="noopener">Discord ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> A COMMUNITY-DRIVEN MINECRAFT SMP</div>
+        <h1>YOUR WORLD.<br><span>YOUR LEGACY.</span></h1>
+        <p class="hero-text">A place to build, explore, team up, and create stories worth remembering. Your next adventure begins on RYZEN SMP.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#connect">Join the server <span>→</span></a>
+          <a class="button button-ghost" href="https://discord.gg/REPLACE_ME" target="_blank" rel="noopener">Join Discord ↗</a>
+        </div>
+        <div class="hero-proof"><span class="proof-icon">✦</span> Build together. Compete fairly. Have fun.</div>
+      </div>
+      <div class="hero-art" aria-label="Minecraft-inspired purple landscape artwork">
+        <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+        <div class="pixel-sun"></div>
+        <div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+        <div class="art-caption"><span class="caption-dot"></span> THE ADVENTURE AWAITS</div>
+        <div class="floating-cube cube-one"></div><div class="floating-cube cube-two"></div>
+      </div>
+    </section>
+
+    <section class="status-strip section-wrap" id="connect">
+      <div class="status-heading"><span class="status-icon">◉</span><div><strong>SERVER STATUS</strong><small id="statusText">Add your server address in script.js</small></div></div>
+      <div class="status-metric"><strong id="playerCount">— / —</strong><small>PLAYERS ONLINE</small></div>
+      <div class="status-metric"><strong id="serverVersion">—</strong><small>VERSION</small></div>
+      <button class="copy-button" id="copyIp">Copy server IP</button>
+    </section>
+
+    <section class="section-wrap intro section-block">
+      <div class="section-kicker">WHY RYZEN?</div>
+      <div class="section-heading-row"><h2>MORE THAN JUST<br><span>A MINECRAFT SERVER.</span></h2><p>Whether you're a builder, explorer, or competitive player, there's a place for you here.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-symbol">⌂</div><h3>Make it yours</h3><p>Build your base, shape your world, and leave a mark that lasts.</p></article>
+        <article class="feature-card"><div class="feature-symbol">⚔</div><h3>Play your way</h3><p>Team up with friends, take on challenges, and enjoy the adventure.</p></article>
+        <article class="feature-card"><div class="feature-symbol">✧</div><h3>Find your people</h3><p>Meet the community, join events, and make new memories together.</p></article>
+      </div>
+    </section>
+
+    <section class="rules-section section-block" id="rules">
+      <div class="section-wrap">
+        <div class="section-kicker">PLAY FAIR</div><div class="section-heading-row"><h2>THE SERVER<br><span>RULEBOOK.</span></h2><p>Keep RYZEN SMP welcoming and fun for everyone. These are starter rules—edit them to match your server.</p></div>
+        <div class="rules-grid">
+          <div class="rule"><b>01</b><div><h3>Respect everyone</h3><p>No harassment, hate speech, threats, or targeted toxicity.</p></div></div>
+          <div class="rule"><b>02</b><div><h3>No cheating</h3><p>No hacked clients, unfair exploits, or gameplay automation that gives an unfair advantage.</p></div></div>
+          <div class="rule"><b>03</b><div><h3>Keep chat clean</h3><p>No spam, excessive caps, malicious links, or advertising without permission.</p></div></div>
+          <div class="rule"><b>04</b><div><h3>Protect builds</h3><p>No griefing, stealing, or entering protected areas without permission.</p></div></div>
+          <div class="rule"><b>05</b><div><h3>Listen to staff</h3><p>Follow reasonable staff instructions and use the proper channel for appeals.</p></div></div>
+          <div class="rule"><b>06</b><div><h3>Use common sense</h3><p>Don't exploit loopholes. If something feels unfair, ask staff first.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="staff">
+      <div class="section-kicker">THE PEOPLE BEHIND RYZEN</div><div class="section-heading-row"><h2>MEET THE<br><span>STAFF TEAM.</span></h2><p>The team keeping the community running. Replace these placeholders with your actual staff details.</p></div>
+      <div class="staff-grid">
+        <article class="staff-card"><div class="avatar">O</div><div class="staff-role">OWNER</div><h3>Owner Name</h3><p>Server founder</p></article>
+        <article class="staff-card"><div class="avatar avatar-two">A</div><div class="staff-role">ADMIN</div><h3>Admin Name</h3><p>Community management</p></article>
+        <article class="staff-card"><div class="avatar avatar-three">M</div><div class="staff-role">MODERATOR</div><h3>Moderator Name</h3><p>Player support</p></article>
+      </div>
+    </section>
+
+    <section class="store-section section-block" id="store">
+      <div class="section-wrap">
+        <div class="section-kicker">SUPPORT THE SERVER</div><div class="section-heading-row"><h2>THE RYZEN<br><span>STORE.</span></h2><p>Showcase your server ranks here. Add your real perks and a trusted checkout link before publishing.</p></div>
+        <div class="rank-grid">
+          <article class="rank-card"><div class="rank-gem">◆</div><div class="rank-label">STARTER</div><h3>VIP</h3><p class="rank-price">₹— <small>/ one-time</small></p><ul><li>Custom in-game tag</li><li>VIP community role</li><li>Perks set by server owner</li></ul><a class="button button-ghost full-button" href="https://example.com" target="_blank" rel="noopener">Add store link</a></article>
+          <article class="rank-card rank-featured"><div class="popular-tag">FEATURED</div><div class="rank-gem">✦</div><div class="rank-label">ELITE</div><h3>MVP</h3><p class="rank-price">₹— <small>/ one-time</small></p><ul><li>Custom in-game tag</li><li>Extra cosmetic perks</li><li>Perks set by server owner</li></ul><a class="button button-primary full-button" href="https://example.com" target="_blank" rel="noopener">Add store link</a></article>
+          <article class="rank-card"><div class="rank-gem">⬡</div><div class="rank-label">PREMIUM</div><h3>LEGEND</h3><p class="rank-price">₹— <small>/ one-time</small></p><ul><li>Custom in-game tag</li><li>Premium community role</li><li>Perks set by server owner</li></ul><a class="button button-ghost full-button" href="https://example.com" target="_blank" rel="noopener">Add store link</a></article>
+        </div>
+        <p class="store-note">Keep purchases optional and fair. Clearly disclose all perks, prices, and refund terms.</p>
+      </div>
+    </section>
+
+    <section class="join-section section-wrap section-block">
+      <div class="join-panel"><div class="section-kicker">READY TO JUMP IN?</div><h2>YOUR NEXT STORY<br>STARTS <span>HERE.</span></h2><p>Join the RYZEN SMP community and start building your legacy.</p><div class="hero-actions"><a class="button button-primary" href="#connect">Copy server IP ↑</a><a class="button button-ghost" href="https://discord.gg/REPLACE_ME" target="_blank" rel="noopener">Discord community ↗</a></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">R</span><span>RYZEN<span class="brand-muted"> SMP</span></span></a><span>Not affiliated with Mojang or Microsoft.</span><span>© <span id="year"></span> RYZEN SMP</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
