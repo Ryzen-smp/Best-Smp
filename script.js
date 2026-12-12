@@ -1,6 +1,6 @@
 // RYZEN SMP site settings — edit these values before publishing.
 const SERVER_IP = "play.ryzensmpx.fun"; // Replace with your Minecraft server IP/domain.
-const DISCORD_INVITE = "https://discord.gg/REPLACE_ME"; // Replace with your permanent Discord invite.
+const DISCORD_INVITE = "https://discord.gg/vygXZzNTt"; // Replace with your permanent Discord invite.
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
